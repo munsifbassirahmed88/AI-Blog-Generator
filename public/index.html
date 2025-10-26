@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Blog Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light-mode">
+  <nav class="navbar">
+    <h1>AI Blog Studio</h1>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <h2>Your AI-Powered Writing Companion</h2>
+      <button id="generateBtn" class="btn-primary">✨ Generate New Blog</button>
+    </header>
+
+    <div id="postsContainer" class="posts-grid">
+      <!-- Posts will be injected here -->
+    </div>
+  </main>
+
+  <!-- Generate Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Generate a New Blog Post</h3>
+      <form id="generateForm">
+        <label for="topic">Topic / Title:</label>
+        <input type="text" id="topic" required placeholder="e.g., Sustainable Fashion" />
+        
+        <label for="length">Length:</label>
+        <select id="length">
+          <option value="short">Short (2 sentences)</option>
+          <option value="medium" selected>Medium (4 sentences)</option>
+          <option value="long">Long (6 sentences)</option>
+        </select>
+        
+        <button type="submit" class="btn-primary">Generate with AI</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <footer class="footer">
+    <p id="footerText">Loading...</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
